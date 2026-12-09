@@ -228,4 +228,4 @@ replace github.com/influxdata/influxdb => github.com/attack/influxdb v1.8.4-0.20
 // the version prometheus was built against.
 replace golang.org/x/exp => golang.org/x/exp v0.0.0-20230713183714-613f0c0eb8a1
 
-go 1.26.10
+go 1.26.12
